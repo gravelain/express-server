@@ -1,0 +1,16 @@
+{
+  "name": "monserveurjs",
+  "version": "1.0.0",
+  "description": "mon nouveau serveur nodejs",
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "nodemon server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
